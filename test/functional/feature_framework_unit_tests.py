@@ -29,6 +29,7 @@ TEST_FRAMEWORK_MODULES = [
     "script",
     "script_util",
     "segwit_addr",
+    "test_combine_logs",
     "wallet_util",
 ]
 
